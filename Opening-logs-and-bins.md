@@ -19,4 +19,4 @@ _Recommend to select as many as you have as long as the important parts of your 
 ![image](https://github.com/user-attachments/assets/89c5581c-9b3c-4a31-9f0d-d327b0f42e42)
 * If you have an incorrect, or missing, variable in your logs this prompt will appear
 * Select the correct logged PID from the list to pair with the variable requested ("BOOST" in this example, so "Boost (psi)" should be selected).
-* If you do not log the variable requested please click the top value (in this example it is shown as "Wrong (Units)"). _Be aware if the PID is required for a function (WG, MAF or Ignition) that function will not work_
+* If you do not log the variable requested please click the top value _Be aware if the PID is required for a function (WG, MAF or Ignition) that function will not work_
