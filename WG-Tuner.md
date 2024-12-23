@@ -11,12 +11,15 @@
 The correction to apply how far off the PUT SP. 0.71 seems to work well, and this should not be touched.
 
 ## Min Pedal
+![image](https://github.com/user-attachments/assets/9ee3ecf9-4fed-4596-ab5d-d1f0638ae036)
 Minimum pedal threshold to include in the calculations. This input is meaningless if logging all the PIDs
 
 ## Maximum PUT Delta
+![image](https://github.com/user-attachments/assets/ec8bc862-66f2-4578-98dd-34e0092c5f39)
 The maximum difference between PUT and PUT SP. This is included to prevent large over/under boosts from effecting future results. If you are seeing over/under boost outside this range you will need to correct the WG tables yourself.
 
 ## Minimum Boost
+![image](https://github.com/user-attachments/assets/3b3a469e-5c17-417c-b7fb-5e93fb5538bc)
 This is the threshold to start including data in the calculations. It may be useful to raise this number, especially if low boost portions of the WG table are showing odd results (though, a reminder, you do not need to, and should never, put results into your actual bin if they do not make sense)
 
 # Interpreting Results
